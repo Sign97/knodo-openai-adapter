@@ -1,0 +1,15 @@
+{
+  "name": "knodo-openai-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local OpenAI-compatible bridge for the Knodo web chat API using an existing browser login.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/openai.test.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
